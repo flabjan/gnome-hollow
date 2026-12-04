@@ -1,0 +1,44 @@
+{
+  "songs": [
+    {
+      "id": "song_1",
+      "title": "Heuvelwals",
+      "seconds": 57.6
+    },
+    {
+      "id": "song_2",
+      "title": "Paddenstoelpolka",
+      "seconds": 45.21
+    },
+    {
+      "id": "song_3",
+      "title": "Kabouterreel",
+      "seconds": 119.74
+    },
+    {
+      "id": "song_4",
+      "title": "Maanlicht",
+      "seconds": 112.6
+    },
+    {
+      "id": "song_5",
+      "title": "Bosmars",
+      "seconds": 92.05
+    },
+    {
+      "id": "song_6",
+      "title": "Slaaplied",
+      "seconds": 73.31
+    },
+    {
+      "id": "song_7",
+      "title": "Visserslied",
+      "seconds": 101.0
+    },
+    {
+      "id": "song_8",
+      "title": "Feestdans",
+      "seconds": 91.69
+    }
+  ]
+}
